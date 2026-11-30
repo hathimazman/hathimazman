@@ -59,7 +59,7 @@
 | **ICD Coding from Discharge Summaries** | End-to-end pipeline for messy EMR exports: cleaning, de-identification, and ICD classification with domain-adaptive pretraining (DAPT) | 🟢 `IN PROGRESS` |
 | **Schistocyte / RBC Morphology Classification** | Cellpose segmentation + RedDino foundation-model embeddings on Chula-RBC-12 | 🏆 `AWARD` |
 | **Microsporidia Detection in Microscopy** | U-Net (ResNet encoder) segmentation and presence/absence detection on stained oil-immersion images, heading toward mobile + web deployment | 🟢 `IN PROGRESS` |
-| **Clinical Dialogue LLM** | LoRA fine-tuning of Llama 3.1 on synthetic doctor–patient conversations | 📝 `UNDER REVIEW` |
+| [**Clinical Dialogue LLM**](https://doi.org/10.3389/fmed.2026.1895321) | LoRA fine-tuning of Llama 3.1 on synthetic doctor–patient conversations for Malay clinical history-taking simulation; published in *Frontiers in Medicine* (2026) | 📄 `PUBLISHED` |
 
 🏆 *RBC morphology project: Excellence Award, AI in Medicine (AIM) Bootcamp 2026, Universiti Malaya*
 
