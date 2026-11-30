@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://linkedin.com/in/hathimazman"><img src="https://img.shields.io/badge/LinkedIn-hathimazman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hathimazman@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-b13e53?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://drhathim.com/cv/"><img src="https://img.shields.io/badge/CV-download-2e5f7a?style=flat-square&logo=readthedocs&logoColor=white" alt="Download CV"></a>
+  <a href="https://drhathim.com"><img src="https://img.shields.io/badge/Web-drhathim.com-ffcd75?style=flat-square&logo=googlechrome&logoColor=black" alt="drhathim.com"></a>
   <img src="https://komarev.com/ghpvc/?username=hathimazman&label=VISITORS&color=38b764&style=flat-square" alt="Profile visitors">
   <img src="https://img.shields.io/badge/STATUS-BUILDING-a7f070?style=flat-square" alt="Status: building">
 </p>
@@ -28,6 +30,22 @@
   <img src="assets/ach-knovasi.svg" alt="kNovasi 2025 winner, UKM level, Alternative Assessment, invited to national level" width="49%">
 </p>
 
+<details>
+<summary><b>🏅 All awards</b></summary>
+<br>
+
+<!-- cv:awards:start -->
+| Year | Award | For |
+|:--:|:--|:--|
+| `Aug 2026` | 🏆 **Excellence Award, AI in Medicine Summer Bootcamp, Universiti Malaya** | Schistocyte identification for microangiopathic haemolytic anaemia |
+| `Jul 2026` | 🏆 **Silver Medal, Innovation Category, DASH 2026 Exhibition, Universiti Sains Malaysia** | MediSnap-IFE: Edge-AI for point-of-care IFE screening |
+| `2025` | 🏆 **Overall Winner, Unimas Digital Technology Nexus 2025** | Beyond The Bedside: A digital transformation of clinical skills training through virtual patients |
+| `2025` | 🏆 **Gold Medal, Unimas Digital Technology Nexus 2025** | Medical Education Dashboard with Artificial Intelligence (MED-AI) |
+| `2025` | 🏆 **Main Winner, Alternative Assessment Category, K-NOVASI UKM 2025** | Karnival Inovasi Pengajaran & Pembelajaran |
+<!-- cv:awards:end -->
+
+</details>
+
 <!-- ============================ PUBLICATIONS ============================ -->
 <img src="assets/h-pubs.svg" alt="Publications" width="100%">
 
@@ -35,15 +53,19 @@
   <a href="https://scholar.google.com/citations?user=HEi3k8cAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-full%20list-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar profile"></a>
 </p>
 
+<!-- cv:papers:start -->
 | Year | Paper |
 |:--:|:--|
-| `2026` | **[Development and expert evaluation of a culturally adapted large language model for Malay clinical history-taking simulation: mixed methods study](https://doi.org/10.3389/fmed.2026.1895321)**<br><sub>Ismail NAS, **Ahmad Azman AH**, Zafira A, Ahmad Faiz MF, Shahahir SS, et al. · *Frontiers in Medicine* 13:1895321</sub> |
-| `2026` | **[Machine learning for the interpretation of serum protein and immunofixation electrophoresis in multiple myeloma: a scoping review](https://doi.org/10.3390/diagnostics16142201)**<br><sub>Mohd Murshid N, **Ahmad Azman AH**, Nasuruddin DN · *Diagnostics* 16(14):2201</sub> |
-| `2026` | **[Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL](https://doi.org/10.1186/s12909-026-09397-z)**<br><sub>**Ahmad Azman AH**, Tiong N, Kamarudin MA, Zamzuri ZH · *BMC Medical Education*</sub> |
-| `2024` | **[Associations between meteorological variation and hospitalisations for rotavirus infections in Kuala Lumpur, Malaysia](https://doi.org/10.1016/j.heliyon.2024.e28574)**<br><sub>Khoo MS, **Azman AHA**, Ismail NAS, Wahab AA, Ali A · *Heliyon* 10(7)</sub> |
-| `2023` | **[Open distance learning in medical education: does it improve students' motivation?](https://doi.org/10.1177/21582440231157687)**<br><sub>Lee JX, **Ahmad Azman AH**, Ng JY, Ismail NAS · *SAGE Open* 13(1)</sub> |
-| `2022` | **[Deciphering learning motivation in open distance learning towards sustainable medical education](https://doi.org/10.3390/su14084497)**<br><sub>Lee JX, **Ahmad Azman AH**, Ng JY, Ismail NAS · *Sustainability* 14(8):4497</sub> |
-| `2020` | **[Reflection of connectivism in medical education and learning motivation during COVID-19](https://doi.org/10.1101/2020.07.07.20147918)**<br><sub>Lee JX, **Ahmad Azman AH**, Ng JY, Ismail NAS · *medRxiv* (preprint)</sub> |
+| `2026` | **[Development and expert evaluation of a culturally adapted large language model for Malay clinical history-taking simulation: Mixed methods study](https://doi.org/10.3389/fmed.2026.1895321)**<br><sub>Ismail, N. A. S., **Ahmad Azman, A. H.**, Zafira, A., Ahmad Faiz, M. F., Shahahir, S. S., Mustafar, R., Mohd Shamsuddin, C., Ma'arof, D. Z., & Sahran, S. *Frontiers in Medicine*, 13, 1895321</sub> |
+| `2026` | **[Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL](https://doi.org/10.1186/s12909-026-09397-z)**<br><sub>**Ahmad Azman, A. H.**, Tiong, N., Kamarudin, M. A., et al. *BMC Medical Education*, 26, 1056</sub> |
+| `2026` | **[Machine learning for the interpretation of serum protein and immunofixation electrophoresis in multiple myeloma: A scoping review](https://doi.org/10.3390/diagnostics16142201)**<br><sub>Mohd Murshid, N., **Ahmad Azman, A. H.**, & Nasuruddin, D. N. *Diagnostics*, 16(14), 2201</sub> |
+| `2024` | **[Associations between meteorological variation and hospitalisations for rotavirus infections in Kuala Lumpur, Malaysia](https://doi.org/10.1016/j.heliyon.2024.e28574)**<br><sub>Khoo, M. S., **Azman, A. H. A.**, Ismail, N. A. S., Wahab, A. A., & Ali, A. *Heliyon*, 10(7)</sub> |
+| `2023` | **[Open distance learning in medical education: Does it improve students' motivation?](https://doi.org/10.1177/21582440231157687)**<br><sub>Lee, J. X., **Ahmad Azman, A. H.**, Ng, J. Y., & Ismail, N. A. S. *SAGE Open*, 13(1), 21582440231157687</sub> |
+| `2022` | **[Deciphering learning motivation in open distance learning towards sustainable medical education](https://doi.org/10.3390/su14084497)**<br><sub>Lee, J. X., **Ahmad Azman, A. H.**, Ng, J. Y., & Ismail, N. A. S. *Sustainability*, 14(8), 4497</sub> |
+| `2022` | **[Flexibility of virtual team-based learning in teaching medical genetics](https://doi.org/10.17576/ajtlhe.1402.2022.02)**<br><sub>Jun Xin, L., **Ahmad Hathim, A. A.**, Jing Yi, N., & Ismail, N. A. S. *ASEAN Journal of Teaching and Learning in Higher Education*, 14(2), 20–33</sub> |
+| `2021` | **[Digital learning in medical education: Comparing experiences of Malaysian and Japanese students](https://doi.org/10.1186/s12909-021-02855-w)**<br><sub>Jun Xin, L., **Ahmad Hathim, A. A.**, Jing Yi, N., Reiko, A., & Ismail, N. A. S. *BMC Medical Education*, 21(1), 418</sub> |
+| `2020` | **[Impact of digital learning on learning motivation among medical students in Universiti Kebangsaan Malaysia (UKM)](https://doi.org/10.21125/edulearn.2020.0632)**<br><sub>**Azman, A. A.**, Lee, J. X., Ng, J. Y., & Ismail, N. A. S. *EDULEARN20 Proceedings*, pp. 1978–1986, IATED</sub> |
+<!-- cv:papers:end -->
 
 <!-- ============================ MAIN QUESTS ============================= -->
 <img src="assets/h-quests.svg" alt="Main quests: current projects" width="100%">
