@@ -28,6 +28,23 @@
   <img src="assets/ach-knovasi.svg" alt="kNovasi 2025 winner, UKM level, Alternative Assessment, invited to national level" width="49%">
 </p>
 
+<!-- ============================ PUBLICATIONS ============================ -->
+<img src="assets/h-pubs.svg" alt="Publications" width="100%">
+
+<p>
+  <a href="https://scholar.google.com/citations?user=HEi3k8cAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-full%20list-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar profile"></a>
+</p>
+
+| Year | Paper |
+|:--:|:--|
+| `2026` | **[Development and expert evaluation of a culturally adapted large language model for Malay clinical history-taking simulation: mixed methods study](https://doi.org/10.3389/fmed.2026.1895321)**<br><sub>Ismail NAS, **Ahmad Azman AH**, Zafira A, Ahmad Faiz MF, Shahahir SS, et al. · *Frontiers in Medicine* 13:1895321</sub> |
+| `2026` | **[Machine learning for the interpretation of serum protein and immunofixation electrophoresis in multiple myeloma: a scoping review](https://doi.org/10.3390/diagnostics16142201)**<br><sub>Mohd Murshid N, **Ahmad Azman AH**, Nasuruddin DN · *Diagnostics* 16(14):2201</sub> |
+| `2026` | **[Social network analysis as a technology-enhanced assessment tool for collaborative skills in medical PBL](https://doi.org/10.1186/s12909-026-09397-z)**<br><sub>**Ahmad Azman AH**, Tiong N, Kamarudin MA, Zamzuri ZH · *BMC Medical Education*</sub> |
+| `2024` | **[Associations between meteorological variation and hospitalisations for rotavirus infections in Kuala Lumpur, Malaysia](https://doi.org/10.1016/j.heliyon.2024.e28574)**<br><sub>Khoo MS, **Azman AHA**, Ismail NAS, Wahab AA, Ali A · *Heliyon* 10(7)</sub> |
+| `2023` | **[Open distance learning in medical education: does it improve students' motivation?](https://doi.org/10.1177/21582440231157687)**<br><sub>Lee JX, **Ahmad Azman AH**, Ng JY, Ismail NAS · *SAGE Open* 13(1)</sub> |
+| `2022` | **[Deciphering learning motivation in open distance learning towards sustainable medical education](https://doi.org/10.3390/su14084497)**<br><sub>Lee JX, **Ahmad Azman AH**, Ng JY, Ismail NAS · *Sustainability* 14(8):4497</sub> |
+| `2020` | **[Reflection of connectivism in medical education and learning motivation during COVID-19](https://doi.org/10.1101/2020.07.07.20147918)**<br><sub>Lee JX, **Ahmad Azman AH**, Ng JY, Ismail NAS · *medRxiv* (preprint)</sub> |
+
 <!-- ============================ MAIN QUESTS ============================= -->
 <img src="assets/h-quests.svg" alt="Main quests: current projects" width="100%">
 
@@ -82,7 +99,7 @@
 
 - [Doctor Matching System Simulation](https://colab.research.google.com/drive/1nrJ4dLl3YKLYSt5fEUCBI53-7Dt0rYCi): matching doctors' skill sets to hospital needs
 - [Radiology App](https://radiologyapp.streamlit.app/): AI tools for radiology education
-- Network Science in Problem-Based Learning
+- Network Science in Problem-Based Learning, published in [*BMC Medical Education* (2026)](https://doi.org/10.1186/s12909-026-09397-z)
 
 </details>
 
